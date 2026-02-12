@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Mac
+.DS_Store
+
+# AWS SAM / build artifacts
+.aws-sam/
+
+# IDE
+.vscode/
+.idea/
