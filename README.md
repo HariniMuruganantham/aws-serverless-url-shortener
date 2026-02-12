@@ -1,5 +1,12 @@
 # 🚀 AWS Serverless URL Shortener
 
+![AWS](https://img.shields.io/badge/AWS-Serverless-orange?logo=amazon-aws)
+![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)
+![API Gateway](https://img.shields.io/badge/API-Gateway-ff4f8b?logo=amazon-aws)
+![Lambda](https://img.shields.io/badge/AWS-Lambda-ff9900?logo=amazon-aws)
+![DynamoDB](https://img.shields.io/badge/AWS-DynamoDB-4053d6?logo=amazon-aws)
+![S3](https://img.shields.io/badge/AWS-S3-569a31?logo=amazon-aws)
+![License](https://img.shields.io/badge/License-MIT-green)
 Scalable, serverless URL shortening service built using AWS native services
 
 ---
@@ -52,7 +59,7 @@ This architecture solves those problems by:
 
 ## 🧠 Architecture Diagram
 
-![Serverless URL Architecture](docs\architecture\serverless-url.png)
+![Serverless URL Architecture](docs/architecture/serverless-url.png)
 
 ### Architecture Flow
 
@@ -185,7 +192,7 @@ Returns → HTTP 302 Redirect
 ## 👩‍💻 Author
 
 Harini Muruganantham
-Cloud & DevOps Enthusiast | AWS
+Cloud Engineer | DevOps Engineer | AWS
 
 ---
 
