@@ -7,6 +7,8 @@
 ![DynamoDB](https://img.shields.io/badge/AWS-DynamoDB-4053d6?logo=amazon-aws)
 ![S3](https://img.shields.io/badge/AWS-S3-569a31?logo=amazon-aws)
 ![License](https://img.shields.io/badge/License-MIT-green)
+
+
 Scalable, serverless URL shortening service built using AWS native services
 
 ---
